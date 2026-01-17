@@ -40,7 +40,7 @@ mvn clean install
 mvn spring-boot:run
 ```
 
-The backend will be running on `http://localhost:8080`. 🚀
+The backend will be running on `http://localhost:8080`.
 
 ## Deployment
 
@@ -106,4 +106,4 @@ Fill in the environment variables in the `docker-compose.yml` file, then run:
 docker-compose up --build
 ```
 
-The backend will be running on `http://localhost:8080`. 🚀
+The backend will be running on `http://localhost:8080`.
